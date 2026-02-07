@@ -29,7 +29,7 @@
         public List<Pixel> Body { get; set; }
         public Pixel Berry { get; set; }
 
-        public Snake(int screenWidth = 32, int screenHeight = 16, int gameSpeed = 500,
+        public Snake(int screenWidth = 16, int screenHeight = 32, int gameSpeed = 500,
             ConsoleColor berryColor = ConsoleColor.Cyan, ConsoleColor headColor = ConsoleColor.Red, ConsoleColor bodyColor = ConsoleColor.Green)
         {
             ScreenWidth = screenWidth;
